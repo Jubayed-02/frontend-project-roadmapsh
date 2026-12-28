@@ -14,4 +14,4 @@ Source Code: [Single-Page-CV](Single-Page-CV/)
 
 Project URL: https://roadmap.sh/projects/basic-html-website
 
-Source Code: [Single-Page-CV](Basic-HTML-Website/)
+Source Code: [Basic HTML Website](Basic-HTML-Website/)
