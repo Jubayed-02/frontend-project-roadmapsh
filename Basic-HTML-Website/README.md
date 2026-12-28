@@ -5,4 +5,4 @@ This website contains only html code of the website like it was asked in the req
 
 To visit the website [click here](https://htmlpreview.github.io/?https://github.com/Jubayed-02/frontend-project-roadmapsh/blob/main/Basic-HTML-Website/index.html)
 
-[The challenge link](https://roadmap.sh/projects/basic-html-website)
+The challenge link: https://roadmap.sh/projects/basic-html-website
