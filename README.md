@@ -1,10 +1,13 @@
-https://roadmap.sh/projects/basic-html-website
+# Frontend Projects - roadmap.sh
 
-Source Code: [Basic HTML Website](Basic-HTML-Website/)
+My solutions to frontend projects from roadmap.sh.
 
-### Single-Page CV
+## Projects
 
-Project URL:  
-https://roadmap.sh/projects/single-page-cv
+### \* Single-Page CV
 
-Source Code: [Single-Page-CV](Single-Page-CV/)
+[Source code](Single-Page-CV/) | [Live demo](https://jubayed-02.github.io/frontend-project-roadmapsh/Single-Page-CV/index.html) | [Project link](https://roadmap.sh/projects/single-page-cv)
+
+### \* Basic HTML Website
+
+[Source code](Basic-HTML-Website/) | [Live demo](https://jubayed-02.github.io/frontend-project-roadmapsh/Basic-HTML-Website/index.html) | [Project link](https://roadmap.sh/projects/basic-html-website)
